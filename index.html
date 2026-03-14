@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expediente RRHH — UTC</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/app-demo.css">
+</head>
+<body>
+
+  <!-- Background FX -->
+  <div class="grid-bg"></div>
+  <div class="scanlines"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="noise"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <!-- Velox Floating Mascot -->
+  <div class="velox-float">
+    <div class="velox-tooltip">¡Hola! Soy Velox 🦅</div>
+    <img src="assets/velox.png" alt="Velox mascota">
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <img src="assets/logo.png" alt="UTC Logo">
+      <div class="nav-logo-text">EXPEDIENTE<br>RRHH — UTC</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">INICIO</a></li>
+      <li><a href="#about">PROYECTO</a></li>
+      <li><a href="#vision">MISIÓN &amp; VISIÓN</a></li>
+      <li><a href="#team">EQUIPO</a></li>
+      <li><a href="#tech">TECNOLOGÍAS</a></li>
+      <li><a href="#app">DEMO APP</a></li>
+    </ul>
+    <div class="nav-status"><span class="pulse-dot"></span>EXPEDIENTE DE RRHH</div>
+  </nav>
+
+  <!-- =================== HERO =================== -->
+  <section id="home" class="hero-section">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-lines"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        PROYECTO INTEGRADOR II — TSU DESARROLLO DE SOFTWARE MULTIPLATAFORMA
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-green">EXPEDIENTE DE</span>
+        <span class="line-white">RECURSOS</span>
+        <span class="line-gold">HUMANOS</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        UNIVERSIDAD TECNOLÓGICA DE COAHUILA — RAMOS ARIZPE
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-val="6">6</span>
+          <span class="stat-label">DESARROLLADORES</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-val="3">3</span>
+          <span class="stat-label">TECNOLOGÍAS CORE</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">FUNCIONAL</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">$0</span>
+          <span class="stat-label">EN LICENCIAS</span>
+        </div>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="assets/informe_final.pdf" download class="btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          DESCARGAR INFORME FINAL
+        </a>
+        <a href="#app" class="btn-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+          VER DEMO APP
+        </a>
+      </div>
+    </div>
+
+    <img src="assets/velox2.png" alt="Velox" class="hero-mascot">
+    <div class="hero-scroll-hint"><span></span>SCROLL</div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== SOBRE EL PROYECTO =================== -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">// DESCRIPCIÓN DEL SISTEMA</span>
+      <h2 class="section-title">SOBRE EL <span>PROYECTO</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="info-grid">
+      <div class="card card-hover" data-index="0">
+        <div class="card-icon">🌐</div>
+        <div class="card-label">¿QUÉ ES?</div>
+        <p>Plataforma web integral construida sobre una arquitectura escalable que conecta una interfaz visual amigable con un motor de seguridad avanzado. Centraliza los expedientes del personal en una base de datos MySQL, usando una API RESTful en C# y frontend en Node.js.</p>
+      </div>
+      <div class="card card-hover" data-index="1">
+        <div class="card-icon">⚙️</div>
+        <div class="card-label">¿QUÉ HACE?</div>
+        <p>Permite dar de alta nuevos trabajadores, registrar bajas, modificar información, administrar catálogos de puestos y departamentos, y consultar expedientes completos de forma inmediata. Valida automáticamente para evitar datos duplicados o incorrectos.</p>
+      </div>
+      <div class="card card-hover" data-index="2">
+        <div class="card-icon">🔒</div>
+        <div class="card-label">LÍMITES</div>
+        <p>El sistema no realiza pagos ni transferencias bancarias. Es de uso exclusivo para el personal autorizado de Recursos Humanos. Opera únicamente dentro de la red interna de los servidores de la UTC, garantizando privacidad total.</p>
+      </div>
+      <div class="card card-hover" data-index="3">
+        <div class="card-icon">🌱</div>
+        <div class="card-label">IMPACTO</div>
+        <p>Moderniza el departamento administrativo eliminando el papel, reduciendo tiempos de búsqueda a segundos, y cuidando el medio ambiente. Ahorro total en licencias SaaS y reducción de horas-hombre en búsquedas manuales.</p>
+      </div>
+    </div>
+
+    <div class="download-zone">
+      <div class="dz-icon">📄</div>
+      <h3>INFORME FINAL DEL PROYECTO</h3>
+      <p>Documento completo con introducción, justificación, objetivos, FODA, Gantt, PERT y anexos de especialidad</p>
+      <a href="assets/informe_final.pdf" download="Informe_Final_RRHH_UTC.pdf" class="btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        DESCARGAR PDF — REPORTE COMPLETO
+      </a>
+    </div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== MISIÓN / VISIÓN / OBJETIVO =================== -->
+  <section id="vision">
+    <div class="section-header">
+      <span class="section-tag">// FUNDAMENTOS DEL PROYECTO</span>
+      <h2 class="section-title">MISIÓN, VISIÓN <span>&amp; OBJETIVO</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="mvg-grid">
+      <div class="mvg-card">
+        <div class="mvg-number">01</div>
+        <span class="mvg-icon">🎯</span>
+        <span class="mvg-label">MISIÓN</span>
+        <div class="mvg-title">Digitalizar la Gestión Humana</div>
+        <p class="mvg-text">Desarrollar e implementar una plataforma web segura y eficiente alojada en los servidores locales de la UTC para digitalizar la gestión del capital humano, protegiendo la integridad de los datos y agilizando las tareas diarias del personal administrativo mediante tecnología de código abierto.</p>
+      </div>
+      <div class="mvg-card">
+        <div class="mvg-number">02</div>
+        <span class="mvg-icon">🔭</span>
+        <span class="mvg-label">VISIÓN</span>
+        <div class="mvg-title">Institución 100% Digital</div>
+        <p class="mvg-text">Ser el sistema de referencia para la gestión de expedientes en la Universidad Tecnológica de Coahuila, eliminando completamente el uso de papel y archivos físicos, y constituyendo un modelo replicable de modernización administrativa para otras instituciones educativas de la región.</p>
+      </div>
+      <div class="mvg-card">
+        <div class="mvg-number">03</div>
+        <span class="mvg-icon">🏁</span>
+        <span class="mvg-label">OBJETIVO GENERAL</span>
+        <div class="mvg-title">Sistema Funcional y Seguro</div>
+        <p class="mvg-text">Desarrollar e implementar un sistema web de Expediente de Recursos Humanos funcional y seguro, alojado en los servidores de la UTC, para la gestión eficiente del capital humano, garantizando la integridad de la información y la optimización de los procesos administrativos.</p>
+      </div>
+    </div>
+
+    <div class="card objectives-card">
+      <div class="card-label">📌 OBJETIVOS ESPECÍFICOS</div>
+      <ul class="obj-list">
+        <li>
+          <span class="obj-num">01</span>
+          <span class="obj-text">Diseñar la estructura de la base de datos en <strong>MySQL</strong> y programar la API en <strong>C#</strong> para gestionar y proteger la integridad de la información.</span>
+        </li>
+        <li>
+          <span class="obj-num">02</span>
+          <span class="obj-text">Crear una interfaz web interactiva y amigable utilizando <strong>Node.js</strong> para la visualización y edición ágil de los expedientes con diseño <em>Zero-Learning</em>.</span>
+        </li>
+        <li>
+          <span class="obj-num">03</span>
+          <span class="obj-text">Configurar y realizar <strong>pruebas de rendimiento</strong> del sistema directamente en la infraestructura de servidores de la Universidad para asegurar su correcto funcionamiento en producción.</span>
+        </li>
+        <li>
+          <span class="obj-num">04</span>
+          <span class="obj-text">Presentar un <strong>proyecto 100% funcional</strong> y destacado durante la Semana de Tecnología, demostrando las capacidades del equipo en desarrollo multiplataforma.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== EQUIPO =================== -->
+  <section id="team">
+    <div class="section-header">
+      <span class="section-tag">// DESARROLLADORES</span>
+      <h2 class="section-title">NUESTRO <span>EQUIPO</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- Osler — Líder -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/osler.png" alt="Osler René Castillo Estrada" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">LÍDER DE PROYECTO</span>
+        <span class="name">Osler René Castillo Estrada</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_osler.png" alt="QR Osler" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+      <!-- Cristian -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/Cristian.png" alt="Cristian Avendaño del Solar" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">CO-LÍDER / BACKEND</span>
+        <span class="name">Cristian Avendaño del Solar</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_cristian.png" alt="QR Cristian" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+      <!-- Alejandro -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/Alejandro.png" alt="Alejandro Candia Hernández" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">PROGRAMADOR BACKEND</span>
+        <span class="name">Alejandro Candia Hernández</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_alejandro.png" alt="QR Alejandro" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+      <!-- Brandon -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/brandon.png" alt="Brandon Arreola Cortes" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">PROGRAMADOR FRONTEND</span>
+        <span class="name">Brandon Arreola Cortés</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_brandon.png" alt="QR Brandon" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+      <!-- Alondra -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/Alondra.png" alt="Alondra Iridany Saucedo Jiménez" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">DOCUMENTACIÓN / QA</span>
+        <span class="name">Alondra Iridany Saucedo Jiménez</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_alondra.png" alt="QR Alondra" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+      <!-- Angel -->
+      <div class="team-card team-card-featured">
+        <div class="team-photo-wrap">
+          <img src="assets/Angel.png" alt="Angel Emmanuel Leyva Muñíz" class="team-photo">
+          <div class="team-photo-ring"></div>
+        </div>
+        <span class="role">PROGRAMADOR FULL STACK</span>
+        <span class="name">Angel Emmanuel Leyva Muñíz</span>
+        <div class="team-qr-wrap">
+          <img src="assets/qr_angel.png" alt="QR Angel" class="team-qr">
+          <span class="team-qr-label">CURRICULUM VITAE</span>
+        </div>
+        <div class="team-card-glow"></div>
+      </div>
+
+    </div>
+
+    <div class="supervisors-grid">
+      <div class="card supervisor-card">
+        <div class="supervisor-icon">🎓</div>
+        <div class="supervisor-role">DOCENTE / SUPERVISORA</div>
+        <div class="supervisor-name">M.C. María Guadalupe González Rodríguez</div>
+        <div class="supervisor-sub">Proyecto Integrador II</div>
+      </div>
+      <div class="card supervisor-card">
+        <div class="supervisor-icon">🏛️</div>
+        <div class="supervisor-role">TUTOR DEL PROYECTO</div>
+        <div class="supervisor-name">José Fernando Marquéz García</div>
+        <div class="supervisor-sub"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== TECNOLOGÍAS =================== -->
+  <section id="tech">
+    <div class="section-header">
+      <span class="section-tag">// STACK TECNOLÓGICO</span>
+      <h2 class="section-title">TECNOLOGÍAS <span>UTILIZADAS</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-chip"><span class="chip-icon">🐬</span> MySQL — Base de datos relacional</div>
+      <div class="tech-chip"><span class="chip-icon">⚙️</span> C# — API RESTful &amp; lógica de negocio</div>
+      <div class="tech-chip"><span class="chip-icon">🟩</span> Node.js — Servidor web &amp; frontend</div>
+      <div class="tech-chip"><span class="chip-icon">🌐</span> HTML5 / CSS3 — Interfaz visual</div>
+      <div class="tech-chip"><span class="chip-icon">⚡</span> JavaScript — Interactividad cliente</div>
+      <div class="tech-chip"><span class="chip-icon">🎨</span> Bootstrap 5 — Diseño responsivo</div>
+      <div class="tech-chip"><span class="chip-icon">🔷</span> Visual Studio 2022 — IDE Backend</div>
+      <div class="tech-chip"><span class="chip-icon">📝</span> VS Code — IDE Frontend</div>
+      <div class="tech-chip"><span class="chip-icon">🐙</span> GitHub Copilot — Asistencia IA</div>
+      <div class="tech-chip"><span class="chip-icon">🛢️</span> Stored Procedures MySQL — Seguridad DB</div>
+    </div>
+
+    <div class="card arch-card">
+      <div class="card-label" style="text-align:center;margin-bottom:2rem">🏗️ ARQUITECTURA DE 3 CAPAS</div>
+      <div class="arch-diagram">
+        <div class="arch-layer arch-layer-green">
+          <div class="arch-layer-icon">🌐</div>
+          <div class="arch-layer-name">FRONTEND</div>
+          <div class="arch-layer-tech">Node.js + HTML/CSS/JS</div>
+        </div>
+        <div class="arch-arrow">
+          <div class="arch-arrow-line"></div>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--g2)"><polygon points="0,5 15,10 0,15"/></svg>
+        </div>
+        <div class="arch-layer arch-layer-gold">
+          <div class="arch-layer-icon">⚙️</div>
+          <div class="arch-layer-name">API REST</div>
+          <div class="arch-layer-tech">C# — Lógica &amp; Seguridad</div>
+        </div>
+        <div class="arch-arrow">
+          <div class="arch-arrow-line"></div>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--g2)"><polygon points="0,5 15,10 0,15"/></svg>
+        </div>
+        <div class="arch-layer arch-layer-green">
+          <div class="arch-layer-icon">🗄️</div>
+          <div class="arch-layer-name">BASE DE DATOS</div>
+          <div class="arch-layer-tech">MySQL — Servidores UTC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== DEMO APP =================== -->
+  <section id="app" class="app-section">
+    <div class="section-header">
+      <span class="section-tag">// DEMOSTRACIÓN INTERACTIVA</span>
+      <h2 class="section-title">SISTEMA EN <span>FUNCIONAMIENTO</span></h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Simulación del sistema real — Inicia sesión y explora todas las funcionalidades del Expediente de Recursos Humanos</p>
+    </div>
+
+    <!-- Marco de navegador -->
+    <div class="app-frame">
+      <div class="app-titlebar">
+        <div class="app-dot red"></div>
+        <div class="app-dot yellow"></div>
+        <div class="app-dot green"></div>
+        <span class="app-titlebar-text">sistema-expedientes-rrhh.utc.edu.mx</span>
+        <img src="assets/velox2.png" class="app-titlebar-icon" alt="velox">
+      </div>
+
+      <!-- Aquí vive toda la demo — app.js la controla -->
+      <div id="app"></div>
+    </div>
+  </section>
+
+  <div class="sep-line"></div>
+
+  <!-- =================== FOOTER =================== -->
+  <footer>
+    <div class="footer-logo">
+      <img src="assets/velox2.png" alt="Velox">
+    </div>
+    <div class="footer-title">EXPEDIENTE DE RECURSOS HUMANOS</div>
+    <div class="footer-text">
+      Universidad Tecnológica de Coahuila · Técnico Superior Universitario en Tecnologías de la Información<br>
+      Área Desarrollo de Software Multiplataforma · Ramos Arizpe, Coahuila · Marzo 2026
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-team">
+      <span>Osler René Castillo Estrada</span>
+      <span>Cristian Avendaño del Solar</span>
+      <span>Alejandro Candia Hernández</span>
+      <span>Brandon Arreola Cortés</span>
+      <span>Alondra Iridany Saucedo Jiménez</span>
+      <span>Angel Emmanuel Leyva Muñíz</span>
+    </div>
+    <div class="footer-supervisors">
+      Docente: <strong>M.C. María Guadalupe González Rodríguez</strong> · Tutor: <strong>José Fernando Marquéz García</strong>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
